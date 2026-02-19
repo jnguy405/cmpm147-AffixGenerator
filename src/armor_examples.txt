@@ -1,0 +1,85 @@
+
+========================================
+   ARMOR AFFIX GENERATOR - EXAMPLES     
+========================================
+
+
+===== ARMOR GENERATOR =====
+Rarity Tier: common | Power Bias: 0
+===========================
+
+1. Strengthened Chainmail
+   Defense: +24 | Durability: 77
+2. Pauldrons of Iron Will
+   Defense: +13 | Durability: 67
+3. Padded Pauldrons of the Barricade
+   Defense: +29 | Durability: 59
+4. Arcane Greaves
+   Defense: +25 | Durability: 59
+5. Helm
+   Defense: +14 | Durability: 66
+
+
+===== ARMOR GENERATOR =====
+Rarity Tier: uncommon | Power Bias: 25
+===========================
+
+1. Studded Platemail
+   Defense: +22 | Durability: 127
+2. Hallowed Breastplate
+   Defense: +21 | Durability: 119
+3. Leather Armor
+   Defense: +39 | Durability: 97
+4. Helmet of the Grunt
+   Defense: +29 | Durability: 136
+5. Cloak
+   Defense: +36 | Durability: 132
+
+
+===== ARMOR GENERATOR =====
+Rarity Tier: rare | Power Bias: 50
+===========================
+
+1. Knight's Scale Armor
+   Defense: +43 | Durability: 145
+2. Quilted Cuirass of the Juggernaut
+   Defense: +51 | Durability: 165
+3. Mantle of the Cavalier
+   Defense: +37 | Durability: 151
+4. Cape of the Bastion
+   Defense: +54 | Durability: 138
+5. Sky-forged Pauldrons of the Leviathan
+   Defense: +48 | Durability: 140
+
+
+===== ARMOR GENERATOR =====
+Rarity Tier: epic | Power Bias: 75
+===========================
+
+1. Cloak
+   Defense: +61 | Durability: 174
+2. Adamantine Boots
+   Defense: +70 | Durability: 194
+3. Giant's Scale Armor
+   Defense: +69 | Durability: 179
+4. Demon-hide Shield
+   Defense: +65 | Durability: 186
+5. Titan's Gauntlets of the Bastion
+   Defense: +67 | Durability: 165
+
+
+===== ARMOR GENERATOR =====
+Rarity Tier: legendary | Power Bias: 100
+===========================
+
+1. Eternal Platemail
+   Defense: +82 | Durability: 244
+2. Scale Armor of Infinite Light
+   Defense: +86 | Durability: 247
+3. Ancient Scale Armor
+   Defense: +86 | Durability: 210
+4. Blessed Cape
+   Defense: +86 | Durability: 237
+5. Boots of Cosmic Balance
+   Defense: +86 | Durability: 248
+

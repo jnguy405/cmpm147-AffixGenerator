@@ -1,0 +1,88 @@
+{
+  "armor_bases": [
+    "Helmet", "Cuirass", "Gauntlets", "Greaves", "Pauldrons",
+    "Boots", "Shield", "Bracers", "Helm", "Breastplate",
+    "Chainmail", "Platemail", "Scale Armor", "Leather Armor",
+    "Hide Armor", "Cloak", "Cape", "Mantle", "Crown", "Circlet"
+  ],
+  
+  "prefixes": {
+    "common": [
+      "Simple", "Plain", "Rusty", "Old", "Worn", "Basic", "Standard",
+      "Iron", "Steel", "Leather", "Chain", "Plate", "Bronze", "Copper",
+      "Tin", "Rough", "Crude", "Patchwork", "Mended", "Scratched"
+    ],
+    "uncommon": [
+      "Sturdy", "Reinforced", "Hardened", "Tempered", "Polished",
+      "Quality", "Superior", "Battle-hardened", "Veteran's", "Soldier's",
+      "Knight's", "Guard's", "Fortified", "Strengthened", "Riveted",
+      "Studded", "Padded", "Quilted", "Banded", "Layered"
+    ],
+    "rare": [
+      "Gleaming", "Enchanted", "Rune-etched", "Blessed", "Guardian's",
+      "Valorous", "Heroic", "Knight's", "Champion's", "Holy",
+      "Consecrated", "Hallowed", "Sanctified", "Divine", "Mystic",
+      "Arcane", "Spell-forged", "Glyph-covered", "Runic", "Sigiled"
+    ],
+    "epic": [
+      "Ancient", "Mythril", "Adamantine", "Crystal", "Obsidian",
+      "Dragon-forged", "Phoenix-feather", "Storm-forged", "Soul-bound",
+      "Blood-forged", "Demon-hide", "Angel-wing", "Titan's", "Giant's",
+      "Elemental", "Frost-forged", "Flame-tempered", "Thunder-forged",
+      "Earth-bound", "Sky-forged"
+    ],
+    "legendary": [
+      "Godslayer's", "Immortal", "Eternal", "Twilight", "Doom-forged",
+      "Celestial", "Infernal", "Void-touched", "Primordial", "Aetherial",
+      "Cosmic", "Multiversal", "Paradox", "Infinity", "Oblivion",
+      "Genesis", "Apocalypse", "Ragnarok", "Armageddon", "Reality-forged"
+    ]
+  },
+  
+  "suffixes": {
+    "common": [
+      "of Defense", "of Protection", "of the Soldier", "of the Guard",
+      "of Fortitude", "of Endurance", "of the Sentinel", "of the Watchman",
+      "of the Footman", "of the Grunt", "of Safety", "of Shelter",
+      "of the Wall", "of the Shield", "of the Bulwark", "of Warding",
+      "of Shielding", "of the Barricade"
+    ],
+    "uncommon": [
+      "of the Knight", "of the Paladin", "of Resilience", "of the Guardian",
+      "of Shielding", "of Warding", "of the Bulwark", "of Stoicism",
+      "of the Cavalier", "of the Templar", "of the Vanguard", "of the Bastion",
+      "of the Rampart", "of the Citadel", "of Fortification", "of Iron Will",
+      "of Steel Spirit", "of Unyielding"
+    ],
+    "rare": [
+      "of Invulnerability", "of the Juggernaut", "of Aegis", "of the Bastion",
+      "of Stonehide", "of Iron Will", "of the Mountain", "of the Colossus",
+      "of the Behemoth", "of the Leviathan", "of the Goliath", "of the Titan",
+      "of the Giant", "of the Cyclops", "of the Monolith", "of Bedrock",
+      "of Granite", "of Diamond"
+    ],
+    "epic": [
+      "of the Ancients", "of Legends", "of Titans", "of Immortals",
+      "of the First Age", "of Eternal Vigil", "of the World Tree",
+      "of the Sun King", "of the Moon Queen", "of the Star Prince",
+      "of the Dragon Lord", "of the Phoenix King", "of the Gryphon Rider",
+      "of the Chimera Slayer", "of the Kraken Hunter", "of Timeless Battle",
+      "of Ages Past", "of Forgotten Wars"
+    ],
+    "legendary": [
+      "of Godhood", "of the Void", "of Annihilation", "of Transcendence",
+      "of the End Times", "of Creation", "of Infinite Souls", "of the Abyss",
+      "of the Beyond", "of Eternal Darkness", "of Infinite Light",
+      "of Absolute Power", "of Divine Right", "of Cosmic Balance",
+      "of Universal Harmony", "of Multiversal Truth", "of Reality's Edge",
+      "of Existence Itself"
+    ]
+  },
+  
+  "name_patterns": [
+    "[prefix] [base]",
+    "[base] [suffix]",
+    "[prefix] [base] [suffix]",
+    "[base]"
+  ]
+}
